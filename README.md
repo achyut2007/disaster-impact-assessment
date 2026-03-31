@@ -83,7 +83,7 @@ To ensure maximum performance and avoid the hallucination risks of untrained neu
 - **Visualization:** Red boundaries are drawn directly onto the Pre-Disaster image to clearly indicate which previously intact structures have been destroyed.
 
 ### 📁 Project Structure
-
+```
 disaster-risk-assessment/
 │
 ├── app.py                                  # Core application (Backend + Frontend + CLI Controller)
@@ -91,6 +91,6 @@ disaster-risk-assessment/
 ├── digitalglobe-philippines-before.jpg     # Sample Pre-disaster imagery
 ├── digitalglobe-philippines-after.jpg      # Sample Post-disaster imagery
 └── README.md                               # Project documentation
-
+```
 
 Developed as a Remote Sensing & CV Prototype.
